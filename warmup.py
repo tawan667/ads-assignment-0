@@ -9,35 +9,27 @@ def sum_even(numbers: list) -> int:
         if numbers[i] % 2 == 0:
             total = total + numbers[i]
         i = i + 1
-    return total
-          
+    return total 
+
 
 class BankAccount:
     """A simple bank account class."""
 
     def __init__(self, owner: str, balance: float = 0.0):
         # TODO (Commit 3): Store owner and initial balance
-        self.owner = owner
-        self.balance = balance
+        pass
 
     def deposit(self, amount: float) -> bool:
         """Add amount to balance if amount > 0 and return True; otherwise return False."""
         # TODO (Commit 3): Implement deposit
-        if amount > 0:
-            self.balance = self.balance + amount
-            return True
-        return False
+        pass
 
     def withdraw(self, amount: float) -> bool:
         """Subtract amount from balance if 0 < amount <= balance and return True; otherwise return False."""
         # TODO (Commit 3): Implement withdraw
-        if 0 < amount <= self.balance:
-            self.balance = self.balance - amount
-            return True
-        return False
-
+        pass
 
     def get_balance(self) -> float:
         """Return the current balance."""
         # TODO (Commit 3): Return balance
-        return self.balance
+        pass
